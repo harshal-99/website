@@ -3,10 +3,9 @@
   "version": "0.0.1",
   "description": "Coding Train Website",
   "main": "none",
-  "dependencies": {},
   "devDependencies": {
     "dotenv": "^8.2.0",
-    "eslint": "^7.2.0",
+    "eslint": "^10.16.0",
     "eslint-config-p5js": "^1.0.1",
     "eslint-config-prettier": "^6.11.0",
     "eslint-plugin-prettier": "^3.1.4",
